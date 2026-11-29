@@ -21,6 +21,7 @@ New Era University
 - [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=893D6CC1B59A6DF4D9C4B48B95E8149DB8CC07C3BCCF1D1C3108E3815EEF750F)
 - [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=B0049C01F08D941640C27AA2B6162E0772821ABCCCCB51AEFB2C67CAF78907C5)
 - [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=C0BACE9F5B933ACDD3F1BE248F3490462D88DE58695977DA6011FA99B3794E1A)
+- [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/320dbd1abc6b4f12a6af47a16d5dac19)
 
 ---
 
