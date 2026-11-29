@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi there! 👋 I'm Althea Loribel C. Largo
 
-<!--
-**tsukkeis/tsukkeis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Aspiring Junior Web Developer
 
-Here are some ideas to get you started:
+I'm **Althea Loribel C. Largo**, a Computer Science student with an interest in web development, programming, and database management. I enjoy learning new technologies, solving problems, and developing creative solutions through code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My journey in technology began when I pursued the **Bachelor of Science in Computer Science** program. I am continuously improving my technical skills and exploring opportunities to grow as an aspiring Junior Web Developer.
+
+---
+
+## 🎓 Education
+
+**Bachelor of Science in Computer Science**  
+New Era University  
+2025 – Present
+
+---
+
+## 📜 Certifications
+
+- [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=893D6CC1B59A6DF4D9C4B48B95E8149DB8CC07C3BCCF1D1C3108E3815EEF750F)
+- [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=B0049C01F08D941640C27AA2B6162E0772821ABCCCCB51AEFB2C67CAF78907C5)
+- [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=C0BACE9F5B933ACDD3F1BE248F3490462D88DE58695977DA6011FA99B3794E1A)
+
+---
+
+## 🛠️ Skill Sets
+
+**Programming Languages**
+- Java
+- JavaScript
+
+**Database Management**
+- IBM DB2 Cloud
+
+**Tools & Technologies**
+- Lucidchart
+- Jaspersoft Studio
+- Eclipse
+- HTML
+
+---
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [Althea Loribel C. Largo](https://www.linkedin.com/in/althea-loribel-largo/)
+- **Email:** [althealoribelcapulonglargo@gmail.com](mailto:althealoribelcapulonglargo@gmail.com)
+
+---
+
+⭐ *"Every line of code is an opportunity to learn, create, and improve."*
